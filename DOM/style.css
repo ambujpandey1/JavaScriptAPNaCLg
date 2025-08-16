@@ -1,0 +1,23 @@
+/* h1 {
+    color: blue;
+    text-decoration: line-through;
+    background-color: yellow;
+} */
+#heading {
+    color: rgb(0, 255, 8);
+    text-decoration: line-through;
+    background-color: yellow;
+} 
+.heading {
+    color: rgb(0, 255, 8);
+    text-decoration: line-through;
+    background-color: yellow;
+} 
+
+body {
+    background-color: pink;
+}
+button {
+    background-color: blueviolet;
+    color: white;
+}
